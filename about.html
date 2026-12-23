@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于玩家 · 世界 Online 体验报告 · Sunny</title>
+  <meta name="description" content="AI 产品经理 Sunny 的玩家档案：能力六维、成长存档点、技能图鉴与组队联系方式。">
+  <meta property="og:title" content="关于玩家 · 世界 Online 体验报告 · Sunny">
+  <meta property="og:description" content="AI 产品经理 Sunny 的玩家档案：能力六维、成长存档点、技能图鉴与组队联系方式。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/img/sunny-favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/sunny-apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+</head>
+<body data-page="about">
+  <main>
+    <section class="page-hero pf-hero">
+      <div class="page-hero-word" aria-hidden="true">PLAYER</div>
+      <div class="container">
+        <div>
+          <span class="eyebrow">Area 03 · 关于玩家</span>
+          <h1>玩家档案</h1>
+          <p class="page-hero-lead">持续的好奇心，持续的探索欲——AI 产品经理 Sunny 的完整角色面板与成长存档。</p>
+        </div>
+        <div class="pf-hero-mascot">
+          <img class="sticker" src="assets/img/stickers/sunny-sticker-01-smile.jpg" alt="Sunny 甜甜微笑">
+          <p class="pf-hero-bubble">这是一份仍在更新中的玩家档案，<br>未来还会解锁更多内容。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 玩家档案：换装列表 / 角色展示 / 状态面板 -->
+    <section class="section" style="padding-top:8px">
+      <div class="container">
+        <div class="pf" data-profile>
+          <!-- 左：角色换装 -->
+          <aside class="card pf-panel pf-outfits">
+            <h2 class="pf-panel-title">👗 角色换装</h2>
+            <div class="pf-outfit-list" data-outfit-list role="radiogroup" aria-label="选择装扮"></div>
+          </aside>
+
+          <!-- 中：角色展示 -->
+          <div class="card pf-stage">
+            <span class="tape tape-left" aria-hidden="true"></span>
+            <div class="pf-stage-head">
+              <span class="chip chip-orange" data-stage-outfit></span>
+              <span class="chip" data-stage-view>正面</span>
+              <span class="reference-label" data-stage-reference hidden>参考案例 · 请替换</span>
+            </div>
+            <div class="pf-stage-main">
+              <button class="pf-arrow pf-arrow-prev" type="button" data-view-prev aria-label="上一个视角">‹</button>
+              <figure class="pf-figure">
+                <img data-stage-img alt="" hidden>
+                <p class="pf-figure-missing" data-stage-missing hidden>这个视角暂未解锁</p>
+              </figure>
+              <button class="pf-arrow pf-arrow-next" type="button" data-view-next aria-label="下一个视角">›</button>
+            </div>
+            <div class="pf-views" data-view-list role="tablist" aria-label="切换视角"></div>
+            <p class="pf-hint">↻ 点击或按左右键切换状态</p>
+          </div>
+
+          <!-- 右：玩家状态 -->
+          <aside class="card pf-panel pf-status">
+            <h2 class="pf-panel-title">🎮 玩家状态</h2>
+            <div class="pf-level">
+              <span class="pf-lv">Lv.<b>∞</b></span>
+              <div class="pf-exp">
+                <span class="pf-exp-label">EXP <b>持续探索中</b></span>
+                <span class="pf-exp-bar" aria-hidden="true"><i style="width:85%"></i></span>
+              </div>
+            </div>
+            <dl class="pf-rows" data-player-fields></dl>
+            <h3 class="pf-radar-title">能力六维图</h3>
+            <svg class="pf-radar" data-radar viewBox="0 0 320 280" role="img" aria-label="Sunny 确认的能力六维图"></svg>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 成长路径 -->
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Save Points</span>
+            <h2>角色存档点</h2>
+          </div>
+          <p>记录你想留下的人生关键事项。</p>
+        </div>
+        <div class="savepoints" data-savepoints></div>
+      </div>
+    </section>
+
+    <!-- 技能树 -->
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">World Online · Skill Book</span>
+            <h2>玩家技能图鉴</h2>
+          </div>
+          <p>点击左侧分类查看技能等级。</p>
+        </div>
+
+        <!-- 属性面板：左侧分类页签，右侧技能列表 -->
+        <div class="attr reveal" data-skillbook>
+          <div class="attr-head">
+            <span class="attr-title">▶ CHARACTER<em>角色属性面板</em></span>
+            <span class="attr-max"><b>Lv.5</b>MAX LEVEL</span>
+          </div>
+          <div class="attr-body">
+            <div class="attr-tabs" data-attr-tabs role="tablist" aria-label="技能分类"></div>
+            <div class="attr-main">
+              <ul class="attr-list" data-attr-list></ul>
+              <div class="attr-locked">
+                <span class="attr-icon">🔒</span>
+                <div>
+                  <strong>✨ 隐藏技能 · 等待解锁</strong>
+                  <p>未来学会的新技能，都将成为玩家成长记录的一部分。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 当前探索方向 + 联系方式 -->
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <!-- 多人联机：左栏介绍固定；右栏依次切换 组队大厅 → 扫码 → 申请已送达 -->
+        <div class="card lobby reveal" data-lobby data-qr-src="assets/contact/wechat-qr.jpg" data-contact-href="" data-contact-label="">
+          <img class="sticker" src="assets/img/stickers/sunny-sticker-05-heart.jpg" alt="Sunny 双手比心" style="left:-44px; top:-40px; transform:rotate(-10deg)">
+
+          <div class="lobby-intro">
+            <div class="lobby-top">
+              <span class="eyebrow">Multiplayer Lobby</span>
+              <span class="lobby-online"><i></i>联机功能开放中</span>
+            </div>
+            <h2>加入组队</h2>
+            <p class="lobby-slogan">做自己，也欢迎和同频的人一起解锁新副本。</p>
+            <p class="lobby-desc">目前常驻北京、随时到岗。无论是 AI 产品岗位机会、AI 项目共创，还是行业交流与灵感碰撞，都欢迎发起组队申请。</p>
+          </div>
+
+          <!-- 第一步：组队大厅 -->
+          <div class="lobby-step" data-lobby-step="party">
+            <span class="lobby-label">PARTY INFORMATION</span>
+            <div class="lobby-box">
+              <div class="lobby-leader">
+                <img class="lobby-avatar" src="assets/img/sunny-avatar.jpg" alt="Sunny">
+                <div>
+                  <strong>队长 · Sunny（AI 产品经理）</strong>
+                  <small>Agent 智能体 · 数字人多模态 · 0-1 软硬件与 B 端商业落地</small>
+                </div>
+                <span class="lobby-tag is-online">在线</span>
+              </div>
+              <div class="lobby-row">
+                <span class="lobby-row-icon">👥</span>
+                <div>
+                  <strong>欢迎联系</strong>
+                  <small>招聘团队 · AI 产品同行 · 创意共创伙伴</small>
+                </div>
+              </div>
+              <div class="lobby-row">
+                <span class="lobby-row-icon">🗺️</span>
+                <div>
+                  <strong>交流与合作方向</strong>
+                  <small>AI 产品岗位机会 / AI 项目共创 / 行业交流</small>
+                </div>
+              </div>
+            </div>
+            <button class="lobby-btn" type="button" data-lobby-go="qr">⚔️ 申请加入队伍</button>
+            <p class="lobby-foot">组队邀请已准备就绪，等待新的剧情发生。</p>
+          </div>
+
+          <!-- 第二步：扫码发送组队申请（网页没有后台，申请就是访客发出的微信好友申请） -->
+          <div class="lobby-step lobby-qr-step" data-lobby-step="qr" hidden>
+            <span class="lobby-sys is-pending">📱 SYSTEM MESSAGE · 组队通道已开启</span>
+            <h3 data-lobby-contact-title>联系队长</h3>
+            <figure class="lobby-qr" data-lobby-qr-frame hidden>
+              <img alt="组队联系二维码" data-lobby-qr hidden>
+              <span class="lobby-qr-missing" hidden>二维码暂时无法加载</span>
+            </figure>
+            <p class="lobby-desc" data-lobby-contact-note>本页暂未公开联系方式。</p>
+            <a class="entry-action" data-lobby-contact-link target="_blank" rel="noopener" hidden></a>
+            <button class="lobby-btn" type="button" data-lobby-go="sent" hidden>✅ 我已发出联系请求</button>
+          </div>
+
+          <!-- 第三步：申请已送达 -->
+          <div class="lobby-step" data-lobby-step="sent" hidden>
+            <span class="lobby-sys">✅ SYSTEM MESSAGE · 申请已送达</span>
+            <h3>组队申请已送达！</h3>
+            <p class="lobby-desc">这是组队流程的确认画面。好友申请通过扫码后在联系平台上发出。</p>
+            <dl class="lobby-box lobby-info">
+              <div><dt>申请类型</dt><dd>岗位机会 / 项目共创 / 行业交流</dd></div>
+              <div><dt>当前状态</dt><dd><span class="lobby-tag is-wait">等待队长通过</span></dd></div>
+            </dl>
+            <p class="lobby-desc">接下来就等待剧情更新吧。队长通过好友验证后，就能开始组队啦。</p>
+            <p class="lobby-quote">「新的联机剧情，正在等待触发……」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js?v=3" defer></script>
+  <script type="module" src="assets/js/about.js?v=5"></script>
+</body>
+</html>

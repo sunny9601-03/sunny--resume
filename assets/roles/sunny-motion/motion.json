@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "roleId": "sunny-motion",
+  "fps": 24,
+  "framing": {
+    "fit": "contain",
+    "zoom": 1.15,
+    "zoomX": 1.07,
+    "zoomY": 1,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "keying": {
+    "algorithm": "dominance-v2",
+    "mode": "green",
+    "keyColor": [18, 168, 72],
+    "similarity": 0.14,
+    "smoothness": 0.08,
+    "dominanceStart": 0.015,
+    "dominanceEnd": 0.12,
+    "spillStart": -0.005,
+    "spillEnd": 0.06,
+    "spill": 1.0
+  },
+  "posters": {
+    "fallback": "../../img/outfits/sunny-working.jpg"
+  },
+  "clips": {
+    "intro": {
+      "src": "work-to-sleep.mp4",
+      "frameCount": 85,
+      "duration": 3.624,
+      "drowsyAtSec": 1.8
+    },
+    "sleep": {
+      "src": "sleep.mp4",
+      "frameCount": 117,
+      "duration": 4.92
+    },
+    "wakeWork": {
+      "src": "wake-work.mp4",
+      "frameCount": 240,
+      "duration": 10.083,
+      "wakePhaseEndSec": 2.6,
+      "workLoopStartSec": 3.0,
+      "workLoopEndMarginSec": 0.12
+    }
+  },
+  "gaze": {
+    "src": "gaze.mp4",
+    "frameCount": 240,
+    "duration": 10.0,
+    "ringStartSec": 1.2,
+    "ringEndSec": 9.85,
+    "ringSlots": 64,
+    "captureWidth": 720,
+    "captureHeight": 1280,
+    "mobileCaptureWidth": 540,
+    "mobileCaptureHeight": 960,
+    "capturePlaybackRate": 1.25,
+    "restSlot": 31,
+    "head": [0.55, 0.35],
+    "deadZonePx": 60,
+    "idleLookBackMs": 2500,
+    "angleKeys": [
+      [0, 90],
+      [5, 48],
+      [10, 8],
+      [15, -22],
+      [21, -55],
+      [27, -95],
+      [31, -130],
+      [39, -175],
+      [46, -205],
+      [54, -235],
+      [59, -252],
+      [64, -270]
+    ]
+  }
+}
